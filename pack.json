@@ -1,7 +1,7 @@
 {
   "id": "music",
   "title": "Music Pack",
-  "description": "The menu theme of Moorhuhn Kart: Open Source Edition.",
-  "author": "mhk-os",
+  "description": "The menu theme of Moorhuhn: Open Source.",
+  "author": "mh-os",
   "menuMusic": ["game/Music/main_theme.mp3"]
 }

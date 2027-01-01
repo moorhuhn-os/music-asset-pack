@@ -5,14 +5,14 @@
 <h1 align="center">Music Pack</h1>
 
 <p align="center">
-  The menu theme of <a href="https://github.com/mhk-os/mhk-os">Moorhuhn Kart: Open Source</a>.
+  The menu theme of <a href="https://github.com/moorhuhn-os/mh-os">Moorhuhn: Open Source</a>.
 </p>
 
 ## Installation
 
 Open Mods in the game, choose Asset Packs, download Music Pack and choose Apply.
 
-To make your own pack, see [Asset packs](https://mhk-os.github.io/mhk-os/asset-packs/index.html).
+To make your own pack, see [Asset packs](https://moorhuhn-os.github.io/mh-os/asset-packs/index.html).
 
 ## License
 
